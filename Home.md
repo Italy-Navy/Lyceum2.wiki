@@ -1,8 +1,10 @@
 # Map configuration
 
-"#" - wall
-"@" - Hero
-"." - void
-"w" - water
-"m" - mob
+***
+
+"#" - wall \n
+"@" - Hero \n
+"." - void \n
+"w" - water \n
+"m" - mob \n
 
